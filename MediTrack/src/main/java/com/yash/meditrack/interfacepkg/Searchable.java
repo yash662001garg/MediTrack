@@ -1,0 +1,8 @@
+
+package com.yash.meditrack.interfacepkg;
+
+import java.util.List;
+
+public interface Searchable<T> {
+    List<T> search(String keyword);
+}
